@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    border-color: theme('colors.surface');
+  }
+  
+  body {
+    background-color: theme('colors.bg');
+    color: theme('colors.text-primary');
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: theme('colors.bg');
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: theme('colors.surface');
+    border-radius: 3px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: theme('colors.text-secondary');
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary hover:bg-blue-600 text-white px-4 py-2 rounded-md transition-colors;
+  }
+  
+  .btn-success {
+    @apply bg-green hover:bg-green-500 text-white px-4 py-2 rounded-md transition-colors;
+  }
+  
+  .btn-danger {
+    @apply bg-red hover:bg-red-500 text-white px-4 py-2 rounded-md transition-colors;
+  }
+  
+  .input-field {
+    @apply bg-surface border border-gray-600 rounded-md px-3 py-2 text-text-primary focus:border-primary focus:outline-none;
+  }
+  
+  .card {
+    @apply bg-surface rounded-lg shadow-card border border-gray-700;
+  }
+}
